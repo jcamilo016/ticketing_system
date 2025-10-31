@@ -1,0 +1,10 @@
+# FastAPI and server dependencies
+fastapi>=0.100.0
+uvicorn[standard]>=0.20.0
+
+# Data validation and serialization
+pydantic>=2.0.0
+email-validator
+
+# Additional utilities
+python-multipart>=0.0.5
