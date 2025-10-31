@@ -1,0 +1,61 @@
+[run]
+# Coverage configuration file
+
+# Source code to measure coverage for
+source = .
+
+# Omit these files/directories from coverage
+omit =
+    # Test files
+    tests/*
+    test_*.py
+    *_test.py
+    
+    # Virtual environments
+    venv/*
+    env/*
+    .venv/*
+    
+    # Python cache
+    __pycache__/*
+    */__pycache__/*
+    
+    # Setup and config files
+    setup.py
+    conftest.py
+
+[report]
+# Exclude certain lines from coverage
+exclude_lines =
+    # Standard pragma
+    pragma: no cover
+    
+    # Don't complain about missing debug code
+    def __repr__
+    def __str__
+    
+    # Don't complain if tests don't hit defensive assertion code
+    raise AssertionError
+    raise NotImplementedError
+    
+    # Don't complain if non-runnable code isn't run
+    if __name__ == .__main__.:
+    if TYPE_CHECKING:
+    if typing.TYPE_CHECKING:
+    
+    # Don't complain about abstract methods
+    @abstractmethod
+    @abc.abstractmethod
+
+# Show missing lines
+show_missing = True
+
+# Precision for coverage percentage
+precision = 2
+
+# Fail if coverage is below this percentage
+fail_under = 70
+
+[html]
+# Directory for HTML coverage report
+directory = htmlcov
